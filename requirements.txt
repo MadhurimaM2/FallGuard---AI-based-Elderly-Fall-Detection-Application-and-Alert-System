@@ -1,0 +1,26 @@
+
+# ==========================================
+# FALLGUARD - PYTHON DEPENDENCIES
+# ==========================================
+
+# Core numerical and data processing
+numpy==1.26.1
+pandas==2.1.4
+
+# Computer vision
+opencv-python==4.8.1.78
+
+# Deep learning and pose estimation
+ultralytics==8.4.215
+
+# Visualization
+matplotlib
+
+# Jupyter notebook support
+ipython
+jupyterlab
+
+# IMPORTANT:
+# PyTorch 2.1.0 was used in the Jetson environment.
+# Install the NVIDIA Jetson-compatible PyTorch build separately.
+# Do not replace it with a generic PyPI PyTorch installation.
